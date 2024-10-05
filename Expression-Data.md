@@ -1,8 +1,6 @@
 **On this page we will provide expression data derived from RNA. Specifically **Raw** data (including sequence reads trimmed and untrimmed) and **Count Matrices**.**
 
 
-**Feature Lists and FastAs** which will include list of discovered products (eg sRNA, lncRNA, and corresponding FastAs) are found [here](https://github.com/urol-e5/deep-dive/wiki/Species-Characteristics-and-Genomic-Resources)
-
 
 
 ## _A. pulchra_
