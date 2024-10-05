@@ -160,7 +160,7 @@ Code for transcripts fasta construction here: https://github.com/urol-e5/deep-di
 ---
 
 # Pocillopora tuahiniensis
-![Screen Shot 2024-02-06 at 10 46 45 AM](https://github.com/urol-e5/deep-dive/assets/5198996/34a11ec3-51e1-4861-a461-57bfa50149b5)
+<img src="https://github.com/urol-e5/deep-dive/assets/5198996/34a11ec3-51e1-4861-a461-57bfa50149b5" alt="description" width="300"/>
 
 _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369.1.5)_
 
