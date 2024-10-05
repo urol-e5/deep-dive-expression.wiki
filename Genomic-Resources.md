@@ -76,6 +76,12 @@ see also:
 ### Genome
 
 
+```
+Number of sequences: 174 
+Total base pairs: 518313916 
+GC content: 39.05%
+Average sequence length: 2978815.61 bp
+```
 
 ### Transcripts
 
