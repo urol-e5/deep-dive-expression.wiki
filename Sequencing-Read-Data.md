@@ -1,4 +1,4 @@
-**On this page we will provide expression data derived from RNA. Specifically **Raw** data (including sequence reads trimmed and untrimmed) and **Count Matrices**.**
+**On this page we will provide expression data derived from RNA. Specifically **Raw** data (including sequence reads trimmed and untrimmed)
 
 
 
@@ -36,7 +36,7 @@ sRNA-seq:
 
 
 
-### Count Matrices
+
 ---
 
 ## _P. evermanni_
@@ -78,7 +78,7 @@ sRNA-seq:
 
 
 
-### Count Matrices
+
 
 ---
 
@@ -116,6 +116,6 @@ sRNA-seq:
 
 
 
-### Count Matrices
+
 
 ---
