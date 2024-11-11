@@ -25,7 +25,7 @@ sRNA-seq:
 
 ## _P. meandrina_
 
-RNA-seq:
+RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/06-Ptuh-Hisat/Ptuh-gene_count_matrix.csv
 
 
 sRNA-seq:
