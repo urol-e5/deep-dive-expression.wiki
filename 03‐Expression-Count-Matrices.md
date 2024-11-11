@@ -14,7 +14,7 @@ sRNA-seq:
 ## _P. evermanni_
 
 
-RNA-seq:
+RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/06-Peve-Hisat/Peve-gene_count_matrix.csv
 
 
 sRNA-seq:
