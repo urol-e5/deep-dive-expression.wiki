@@ -84,6 +84,8 @@ GC content: 39.05%
 Average sequence length: 2978815.61 bp
 ```
 
+- `Apulchra-genome.gtf` - https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulchra-genome.gtf
+
 ### Transcripts
 
 
