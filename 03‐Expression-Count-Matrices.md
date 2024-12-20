@@ -8,6 +8,7 @@ _see below for code_
 
 sRNA-seq: https://github.com/urol-e5/deep-dive-expression/tree/main/D-Apul/output/03.1-Apul-sRNA-summary
 
+lncRNA: https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/19-Apul-lncRNA-matrix/Apul-lncRNA-counts.txt
 
 ---
 
@@ -19,7 +20,7 @@ RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output
 
 sRNA-seq: https://github.com/urol-e5/deep-dive-expression/tree/main/E-Peve/output/03.1-Peve-sRNA-summary
 
-
+lncRNA: https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/07-Peve-lncRNA-matrix/Peve-lncRNA-counts.txt
 
 ---
 
