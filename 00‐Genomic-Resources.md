@@ -73,8 +73,9 @@ Table denoted samples for D, E, and F
 
 see also:
 
-### Genome
+### Genome: 
 
+- `Apulcra-genome.fa` - https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.fa
 
 ```
 Number of sequences: 174 
