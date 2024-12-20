@@ -89,6 +89,7 @@ Average sequence length: 2978815.61 bp
 
 ### Protein
 
+- `Apulchra-genome.pep.faa` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/main/D-Apul/data/Apulchra-genome.pep.faa
 
 ### sRNA
 
