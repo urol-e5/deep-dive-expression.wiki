@@ -140,9 +140,10 @@ see also:
 - md5: `8e58bf0417bab85a2882f95fb2e8bb56`
 
 
-- Porites_evermanni_v1.annot.gff: https://gannet.fish.washington.edu/seashell/snaps/Porites_evermanni_v1.annot.gff : downloaded https://www.genoscope.cns.fr/corals/genomes.html on 062923
+- `Porites_evermanni_validated.gff`: https://github.com/urol-e5/deep-dive-expression/raw/2abb5357f0f984fdaa3ec8731d0b17208a3e7b3a/E-Peve/data/Porites_evermanni_validated.gff
 
-- md5: `9ef993fdb4ae01ea1a6c64c855dd8472`
+  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/c01219e99c7552c73eb1d7e7d5ef2c62aad82016/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `c01219e`)
+
 
 ### Transcripts 
 
