@@ -201,13 +201,13 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### Genes
 
-   - [Pocillopora_meandrina_HIv1.genes.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.genes.gff3) (55MB)
+- `Pocillopora_meandrina_HIv1.genes-validated.gff3`: https://github.com/urol-e5/deep-dive-expression/raw/f62c6d01e04ef0007f2f53af84181481d64d29c1/F-Ptuh/data/Pocillopora_meandrina_HIv1.genes-validated.gff3
 
-        - MD5 checksum: `ace5c9a588321fada8e6771a1c758861`
+  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/616189c93aece1c961ae2212368e80ea8c0cc860/F-Ptuh/code/00.00-genome-GFF-formatting.Rmd) (commit: `616189c`)
 
-        - Downloaded 20230519: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
+- `Pocillopora_meandrina_HIv1.genes-validated.gtf`: https://github.com/urol-e5/deep-dive-expression/raw/f62c6d01e04ef0007f2f53af84181481d64d29c1/F-Ptuh/data/Pocillopora_meandrina_HIv1.genes-validated.gtf
 
-        - NOTE: This is labelled as a GFF3, but in reality is a GTF file; as it only contains transcript/exon/CDS features. There are no gene features (e.g. 5'/3'UTR, mRNA, etc)
+  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/616189c93aece1c961ae2212368e80ea8c0cc860/F-Ptuh/code/00.00-genome-GFF-formatting.Rmd) (commit: `616189c`)
 
 ### Transposable Elements via Repeat Masker
 (https://github.com/urol-e5/deep-dive/issues/4)
