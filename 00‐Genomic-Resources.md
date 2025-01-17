@@ -75,7 +75,7 @@ see also:
 
 ### Genome: 
 
-- `Apulcra-genome.fa` - https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.fa
+- `Apulcra-genome.fa`: https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.fa
 
 ```
 Number of sequences: 174 
@@ -83,6 +83,8 @@ Total base pairs: 518313916
 GC content: 39.05%
 Average sequence length: 2978815.61 bp
 ```
+
+- `Apulcra-genome.gff`: https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/data/Apulcra-genome.gff
 
 - `Apulchra-genome.gtf` - https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulchra-genome.gtf
 
