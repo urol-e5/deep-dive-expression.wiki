@@ -144,6 +144,10 @@ see also:
 
   - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/c01219e99c7552c73eb1d7e7d5ef2c62aad82016/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `c01219e`)
 
+- `Porites_evermanni_validated.gtf`: https://github.com/urol-e5/deep-dive-expression/blob/b0290e08af4eaeed30d74a758965debef6111801/E-Peve/data/Porites_evermanni_validated.gtf
+
+  - Code [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/b0290e08af4eaeed30d74a758965debef6111801/E-Peve/code/00.00-genome-GFF-formatting.Rmd)
+
 
 ### Transcripts 
 
