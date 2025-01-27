@@ -140,13 +140,13 @@ see also:
 - md5: `8e58bf0417bab85a2882f95fb2e8bb56`
 
 
-- `Porites_evermanni_validated.gff`: https://github.com/urol-e5/deep-dive-expression/raw/2abb5357f0f984fdaa3ec8731d0b17208a3e7b3a/E-Peve/data/Porites_evermanni_validated.gff
+- `Porites_evermanni_validated.gff3`: https://github.com/urol-e5/deep-dive-expression/blob/b0290e08af4eaeed30d74a758965debef6111801/E-Peve/data/Porites_evermanni_validated.gff3
 
-  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/c01219e99c7552c73eb1d7e7d5ef2c62aad82016/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `c01219e`)
+  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/b0290e08af4eaeed30d74a758965debef6111801/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `b0290e0`)
 
 - `Porites_evermanni_validated.gtf`: https://github.com/urol-e5/deep-dive-expression/blob/b0290e08af4eaeed30d74a758965debef6111801/E-Peve/data/Porites_evermanni_validated.gtf
 
-  - Code [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/b0290e08af4eaeed30d74a758965debef6111801/E-Peve/code/00.00-genome-GFF-formatting.Rmd)
+  - Code [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/b0290e08af4eaeed30d74a758965debef6111801/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `b0290e0`)
 
 
 ### Transcripts 
