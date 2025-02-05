@@ -27,7 +27,7 @@ lncRNA: https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/
 
 ## _P. tuh_
 
-RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/06-Ptuh-Hisat/Ptuh-gene_count_matrix.csv
+RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/06.2-Ptuh-Hisat/Ptuh-gene_count_matrix.csv
 
 
 sRNA-seq: https://github.com/urol-e5/deep-dive-expression/tree/main/F-Ptuh/output/03.1-Ptuh-sRNA-summary
