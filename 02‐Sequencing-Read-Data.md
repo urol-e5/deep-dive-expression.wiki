@@ -1,4 +1,3 @@
-**On this page we will provide expression data derived from RNA. Specifically **Raw** data (including sequence reads trimmed and untrimmed)
 
 
 
