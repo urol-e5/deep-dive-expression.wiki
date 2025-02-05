@@ -15,7 +15,7 @@ lncRNA: https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/
 ## _P. evermanni_
 
 
-RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/06-Peve-Hisat/Peve-gene_count_matrix.csv
+RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/06.2-Peve-Hisat/Peve-gene_count_matrix.csv
 
 
 sRNA-seq: https://github.com/urol-e5/deep-dive-expression/tree/main/E-Peve/output/03.1-Peve-sRNA-summary
