@@ -22,15 +22,20 @@ WGBS:
 - [https://owl.fish.washington.edu/nightingales/E5-coral-deep-dive-expression/genohub2216545/](https://owl.fish.washington.edu/nightingales/E5-coral-deep-dive-expression/genohub2216545/)
 
    - FastQ prefix: 
-```
-413_
-423_
-427_
-439_
-467_
-```
 
-   - NOTE: These get renamed for downstream project naming consistency to `<col_id>-<timepoint>_*` in [00.00-D-Apul-WGBS-reads-FastQC-MultiQC.md](https://github.com/urol-e5/deep-dive-expression/blob/c650c04803e8f86afc2424275e5c8b48c7107027/D-Apul/code/00.00-D-Apul-WGBS-reads-FastQC-MultiQC.md)
+   ```
+   413_
+   423_
+   427_
+   439_
+   467_
+   ```
+
+
+    - NOTE: These get renamed for downstream project naming consistency to `<col_id>-<timepoint>_*` in [00.00-D-Apul-WGBS-reads-FastQC-MultiQC.md](https://github.com/urol-e5/deep-dive-expression/blob/c650c04803e8f86afc2424275e5c8b48c7107027/D-Apul/code/00.00-D-Apul-WGBS-reads-FastQC-MultiQC.md)
+
+- [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/deep-dive-expression/D-Apul/output/00.00-D-Apul-WGBS-reads-FastQC-MultiQC/raw-fastqc/multiqc_report.html)
+
 
 
 ### TRIMMED
@@ -80,6 +85,26 @@ sRNA-seq:
 
   - FastQ prefix: `sRNA-`
 
+WGBS:
+
+- [https://owl.fish.washington.edu/nightingales/E5-coral-deep-dive-expression/genohub2216545/](https://owl.fish.washington.edu/nightingales/E5-coral-deep-dive-expression/genohub2216545/)
+
+   - FastQ prefix: 
+
+    ```
+    471_
+    491_
+    421_
+    487_
+    489_
+    ```
+
+   - NOTE: These get renamed for downstream project naming consistency to `<col_id>-<timepoint>_*` in [00.00-E-Peve-WGBS-reads-FastQC-MultiQC.md](https://github.com/urol-e5/deep-dive-expression/blob/c650c04803e8f86afc2424275e5c8b48c7107027/E-Peve/code/00.00-E-Peve-WGBS-reads-FastQC-MultiQC.md)
+
+
+- [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/deep-dive-expression/E-Peve/output/00.00-E-Peve-WGBS-reads-FastQC-MultiQC/raw-fastqc/multiqc_report.html)
+
+
 ### TRIMMED
 
 RNA-seq:
@@ -95,7 +120,12 @@ sRNA-seq:
     - [Trimming details](https://robertslab.github.io/sams-notebook/posts/2023/2023-06-20-Trimming-and-QC---E5-Coral-sRNA-seq-Data-fro-A.pulchra-P.evermanni-and-P.meandrina-Using--FastQC-flexbar-and-MultiQC-on-Mox/)
 
 
+WGBS:
 
+- [hhttps://gannet.fish.washington.edu/gitrepos/urol-e5/deep-dive-expression/E-Peve/output/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC/trimmed-fastqs/](https://gannet.fish.washington.edu/gitrepos/urol-e5/deep-dive-expression/E-Peve/output/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC/trimmed-fastqs/)
+
+
+    - [Trimming details](https://github.com/urol-e5/deep-dive-expression/blob/c650c04803e8f86afc2424275e5c8b48c7107027/E-Peve/code/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC.md)
 
 
 
