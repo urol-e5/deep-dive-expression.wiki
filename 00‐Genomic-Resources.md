@@ -75,7 +75,7 @@ see also:
 
 ### Genome: 
 
-- `Apulcra-genome.fa`: https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.fa
+- `Apulcra-genome.fa`: `https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.fa`
 
 ```
 Number of sequences: 174 
