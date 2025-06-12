@@ -98,6 +98,9 @@ Average sequence length: 2978815.61 bp
 
 ### sRNA
 
+- `known_miRNAs.gff3` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/output/11-Apul-sRNA-ShortStack_4.1.0-pulchra_genome/ShortStack_out/known_miRNAs.gff3
+
+- 'known_miRNAs_unaligned.fasta` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/output/11-Apul-sRNA-ShortStack_4.1.0-pulchra_genome/ShortStack_out/known_miRNAs_unaligned.fasta
 
 ### lncRNA 
 
