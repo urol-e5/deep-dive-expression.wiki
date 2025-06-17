@@ -160,7 +160,7 @@ Code for transcripts fasta construction here: https://github.com/urol-e5/deep-di
 
 ### sRNA
 
-- 'Peve-mature-miRNA` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/14-Peve-miRNA-lncRNA-BLASTs-miRanda/Peve_ShortStack_4.1.0_mature.fasta
+- `Peve-mature-miRNA` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/14-Peve-miRNA-lncRNA-BLASTs-miRanda/Peve_ShortStack_4.1.0_mature.fasta
 
 
 ### lncRNA
