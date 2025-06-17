@@ -160,13 +160,7 @@ Code for transcripts fasta construction here: https://github.com/urol-e5/deep-di
 
 ### sRNA
 
-- `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230731-peve-E5_coral-ShortStack-sRNAseq/P_evermanni/ShortStack_out/known_miRNAs.gff3
 
-  - md5: `5df2467b645659472bc23d041756e94e`
-
-- `known_miRNAs.fasta` - https://gannet.fish.washington.edu/Atumefaciens/20230731-peve-E5_coral-ShortStack-sRNAseq/P_evermanni/ShortStack_out/known_miRNAs.fasta
-
-  - md5: `442af6be35fa6870a88db7908aaf25c2`
 
 ### lncRNA
 
@@ -226,13 +220,7 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### sRNA
 
-   - `known_miRNAs.gff3` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.gff3
 
-      - md5: `202a1cdd106eaa2a67181259ae4f0012`
-
-   - `known_miRNAs.fasta` - https://gannet.fish.washington.edu/Atumefaciens/20230628-E5_coral-ShortStack-sRNAseq/P_meandrina/ShortStack_out/known_miRNAs.fasta
-
-      - md5: `c1850de64682fea588fdec9e48715f0d`
 
 ### lncRNA
 
