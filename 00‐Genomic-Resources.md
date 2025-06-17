@@ -160,6 +160,7 @@ Code for transcripts fasta construction here: https://github.com/urol-e5/deep-di
 
 ### sRNA
 
+- 'Peve-mature-miRNA` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/14-Peve-miRNA-lncRNA-BLASTs-miRanda/Peve_ShortStack_4.1.0_mature.fasta
 
 
 ### lncRNA
@@ -220,7 +221,7 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### sRNA
 
-
+- `Ptuh-mature-miRNA` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/F-Ptuh/output/14-Ptuh-miRNA-lncRNA-BLASTs-miRanda/Ptuh_ShortStack_4.1.0_mature.fasta
 
 ### lncRNA
 
