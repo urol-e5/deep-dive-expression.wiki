@@ -167,10 +167,11 @@ Code for transcripts fasta construction here: https://github.com/urol-e5/deep-di
 
 ### lncRNA
 
-- `Peve_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/E-Peve/output/Peve_lncRNA.fasta
+- `Peve_lncRNAs.fasta` - https://gannet.fish.washington.edu/acropora/E5-deep-dive-expression/output/01.6-lncRNA-pipline/Peve_lncRNA.fasta
 
-- `Peve_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/E-Peve/output/Peve_lncRNA.bed
+- `lncRNA.bed` - https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.61-lncRNA-pipeline/lncRNA.bed
 
+`lncRNA.gtf` - https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.61-lncRNA-pipeline/lncRNA.gtf
 
 ### Proteins
 
@@ -227,9 +228,11 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### lncRNA
 
-   - `Pmea_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.fasta
+- `Ptuh_lncRNAs.fasta` - https://gannet.fish.washington.edu/acropora/E5-deep-dive-expression/output/01.6-lncRNA-pipline/Ptuh_lncRNA.fasta
 
-   - `Pmea-lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.bed
+- `lncRNA.bed` - https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.62-lncRNA-pipeline/lncRNA.bed
+
+- `lncRNA.gtf` - https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.62-lncRNA-pipeline/lncRNA.gtf
 
 
 
