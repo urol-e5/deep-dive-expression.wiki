@@ -84,9 +84,17 @@ GC content: 39.05%
 Average sequence length: 2978815.61 bp
 ```
 
-- `Apulcra-genome.gff`: `https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.gff`
+- `Apulcra-genome.gff` -  `https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.gff`
 
 - `Apulchra-genome.gtf` - `https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulchra-genome.gtf`
+
+### UTRs
+
+- `Apul.GFFannotation.3UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/output/15-Apul-annotate-UTRs/Apul.GFFannotation.3UTR_1kb_corrected.gff`
+
+- `Apul.GFFannotation.5UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/output/15-Apul-annotate-UTRs/Apul.GFFannotation.5UTR_1kb_corrected.gff`
+
+UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in `https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/code/15-Apul-annotate-UTRs.Rmd`
 
 ### Transcripts
 
@@ -152,6 +160,13 @@ see also:
 
   - Code [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/b0290e08af4eaeed30d74a758965debef6111801/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `b0290e0`)
 
+### UTRs
+
+- `Peve.GFFannotation.3UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/16-Peve-annotate-UTRs/Peve.GFFannotation.3UTR_1kb_corrected.gff`
+
+- `Peve.GFFannotation.5UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/16-Peve-annotate-UTRs/Peve.GFFannotation.5UTR_1kb_corrected.gff`
+
+UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in `https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/code/16-Peve-annotate-UTRs.Rmd`
 
 ### Transcripts 
 
@@ -212,6 +227,14 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 - `Pocillopora_meandrina_HIv1.genes-validated.gtf`: https://github.com/urol-e5/deep-dive-expression/raw/f62c6d01e04ef0007f2f53af84181481d64d29c1/F-Ptuh/data/Pocillopora_meandrina_HIv1.genes-validated.gtf
 
   - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/616189c93aece1c961ae2212368e80ea8c0cc860/F-Ptuh/code/00.00-genome-GFF-formatting.Rmd) (commit: `616189c`)
+
+### UTRs
+
+- `Ptuh.GFFannotation.3UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/F-Ptuh/output/16-Ptuh-annotate-UTRs/Ptuh.GFFannotation.3UTR_1kb_corrected.gff`
+
+- `Ptuh.GFFannotation.5UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/F-Ptuh/output/16-Ptuh-annotate-UTRs/Ptuh.GFFannotation.5UTR_1kb_corrected.gff`
+
+UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in `https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/code/16-Ptuh-annotate-UTRs.Rmd`
 
 ### Transposable Elements via Repeat Masker
 (https://github.com/urol-e5/deep-dive/issues/4)
