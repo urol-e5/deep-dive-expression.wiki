@@ -84,17 +84,17 @@ GC content: 39.05%
 Average sequence length: 2978815.61 bp
 ```
 
-- `Apulcra-genome.gff` -  `https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.gff`
+- `Apulcra-genome.gff` -  https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulcra-genome.gff
 
-- `Apulchra-genome.gtf` - `https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulchra-genome.gtf`
+- `Apulchra-genome.gtf` - https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulchra-genome.gtf
 
 ### UTRs
 
-- `Apul.GFFannotation.3UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/output/15-Apul-annotate-UTRs/Apul.GFFannotation.3UTR_1kb_corrected.gff`
+- `Apul.GFFannotation.3UTR_1kb_corrected.gff` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/output/15-Apul-annotate-UTRs/Apul.GFFannotation.3UTR_1kb_corrected.gff
 
-- `Apul.GFFannotation.5UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/output/15-Apul-annotate-UTRs/Apul.GFFannotation.5UTR_1kb_corrected.gff`
+- `Apul.GFFannotation.5UTR_1kb_corrected.gff` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/D-Apul/output/15-Apul-annotate-UTRs/Apul.GFFannotation.5UTR_1kb_corrected.gff
 
-UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in `https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/code/15-Apul-annotate-UTRs.Rmd`
+UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in [`15-Apul-annotate-UTRs.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/code/15-Apul-annotate-UTRs.Rmd)
 
 ### Transcripts
 
@@ -104,9 +104,19 @@ UTR regions defined as 1kb preceding/following the mRNA and manually identified.
 
 - `Apulchra-genome.pep.faa` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/main/D-Apul/data/Apulchra-genome.pep.faa
 
-### sRNA
+### miRNA
 
-- `Apul-mature-miRNA` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/D-Apul/output/17-Apul-miRNA-lncRNA-BLASTs-RNAhybrid/Apul_ShortStack_4.1.0_mature.fasta
+- `Apul_mature.fasta` - https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/11-Apul-sRNA-ShortStack_4.1.0-pulchra_genome/Apul_ShortStack_4.1.0_mature.fasta
+
+- `Apul_mature.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/11-Apul-sRNA-ShortStack_4.1.0-pulchra_genome/Apul_ShortStack_4.1.0_mature.gff3
+
+- `Apul_star.fasta` - https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/11-Apul-sRNA-ShortStack_4.1.0-pulchra_genome/Apul_ShortStack_4.1.0_star.fasta
+
+- `Apul_star.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/11-Apul-sRNA-ShortStack_4.1.0-pulchra_genome/Apul_ShortStack_4.1.0_star.gff3
+
+- `Apul_precursor.fasta` - https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/11-Apul-sRNA-ShortStack_4.1.0-pulchra_genome/Apul_ShortStack_4.1.0_precursor.fasta
+
+- `Apul_precursor.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/11-Apul-sRNA-ShortStack_4.1.0-pulchra_genome/Apul_ShortStack_4.1.0_precursor.gff3
 
 
 ### lncRNA 
@@ -162,11 +172,11 @@ see also:
 
 ### UTRs
 
-- `Peve.GFFannotation.3UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/16-Peve-annotate-UTRs/Peve.GFFannotation.3UTR_1kb_corrected.gff`
+- `Peve.GFFannotation.3UTR_1kb_corrected.gff` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/16-Peve-annotate-UTRs/Peve.GFFannotation.3UTR_1kb_corrected.gff
 
-- `Peve.GFFannotation.5UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/16-Peve-annotate-UTRs/Peve.GFFannotation.5UTR_1kb_corrected.gff`
+- `Peve.GFFannotation.5UTR_1kb_corrected.gff` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/16-Peve-annotate-UTRs/Peve.GFFannotation.5UTR_1kb_corrected.gff
 
-UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in `https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/code/16-Peve-annotate-UTRs.Rmd`
+UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in [`16-Peve-annotate-UTRs.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/code/16-Peve-annotate-UTRs.Rmd)
 
 ### Transcripts 
 
@@ -175,9 +185,19 @@ UTR regions defined as 1kb preceding/following the mRNA and manually identified.
 Constructed by extracting and aligning all CDS sequences from the gff `Porites_evermanni_v1.annot.gff` (https://gannet.fish.washington.edu/kdurkin1/deep-dive/E-Peve/data/Porites_evermanni_v1.annot.gff, downloaded from https://www.genoscope.cns.fr/corals/genomes.html March 11, 2022) with scaffold `Porites_evermanni_v1.fa` (https://gannet.fish.washington.edu/kdurkin1/deep-dive/E-Peve/data/Porites_evermanni_v1.fa, downloaded from https://www.genoscope.cns.fr/corals/genomes.html March 11, 2022). 
 Code for transcripts fasta construction here: https://github.com/urol-e5/deep-dive/blob/main/E-Peve/code/12-Peve-RNAseq-kallisto.md
 
-### sRNA
+### miRNA
 
-- `Peve-mature-miRNA` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/E-Peve/output/14-Peve-miRNA-lncRNA-BLASTs-miRanda/Peve_ShortStack_4.1.0_mature.fasta
+- `Peve_mature.fasta - https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/05-Peve-sRNA-ShortStack_4.1.0/Peve_ShortStack_4.1.0_mature.fasta
+
+- `Peve_mature.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/05-Peve-sRNA-ShortStack_4.1.0/Peve_ShortStack_4.1.0_mature.gff3
+
+- `Peve_star.fasta` - https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/05-Peve-sRNA-ShortStack_4.1.0/Peve_ShortStack_4.1.0_star.fasta
+
+- `Peve_star.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/05-Peve-sRNA-ShortStack_4.1.0/Peve_ShortStack_4.1.0_star.gff3
+
+- `Peve_precursor.fasta` - https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/05-Peve-sRNA-ShortStack_4.1.0/Peve_ShortStack_4.1.0_precursor.fasta
+
+- `Peve_precursor.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output/05-Peve-sRNA-ShortStack_4.1.0/Peve_ShortStack_4.1.0_precursor.gff3
 
 
 ### lncRNA
@@ -230,11 +250,11 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### UTRs
 
-- `Ptuh.GFFannotation.3UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/F-Ptuh/output/16-Ptuh-annotate-UTRs/Ptuh.GFFannotation.3UTR_1kb_corrected.gff`
+- `Ptuh.GFFannotation.3UTR_1kb_corrected.gff` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/F-Ptuh/output/16-Ptuh-annotate-UTRs/Ptuh.GFFannotation.3UTR_1kb_corrected.gff
 
-- `Ptuh.GFFannotation.5UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/F-Ptuh/output/16-Ptuh-annotate-UTRs/Ptuh.GFFannotation.5UTR_1kb_corrected.gff`
+- `Ptuh.GFFannotation.5UTR_1kb_corrected.gff` - `https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/F-Ptuh/output/16-Ptuh-annotate-UTRs/Ptuh.GFFannotation.5UTR_1kb_corrected.gff
 
-UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in `https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/code/16-Ptuh-annotate-UTRs.Rmd`
+UTR regions defined as 1kb preceding/following the mRNA and manually identified. See details in [`16-Ptuh-annotate-UTRs.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/code/16-Ptuh-annotate-UTRs.Rmd)
 
 ### Transposable Elements via Repeat Masker
 (https://github.com/urol-e5/deep-dive/issues/4)
@@ -245,9 +265,20 @@ UTR regions defined as 1kb preceding/following the mRNA and manually identified.
 
    - `Pocillopora_meandrina_HIv1.genes.cds.fna` - https://gannet.fish.washington.edu/acropora/E5-deep-dive/Transcripts/Pocillopora_meandrina_HIv1.genes.cds.fna; (http://cyanophora.rutgers.edu/Pocillopora_meandrina/)
 
-### sRNA
+### miRNA
 
-- `Ptuh-mature-miRNA` - https://github.com/urol-e5/deep-dive-expression/raw/refs/heads/main/F-Ptuh/output/14-Ptuh-miRNA-lncRNA-BLASTs-miRanda/Ptuh_ShortStack_4.1.0_mature.fasta
+- `Ptuh_mature.fasta` - https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/05-Ptuh-sRNA-ShortStack_4.1.0/Ptuh_ShortStack_4.1.0_mature.fasta
+
+- `Ptuh_mature.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/05-Ptuh-sRNA-ShortStack_4.1.0/Ptuh_ShortStack_4.1.0_mature.gff3
+
+- `Ptuh_star.fasta` - https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/05-Ptuh-sRNA-ShortStack_4.1.0/Ptuh_ShortStack_4.1.0_star.fasta
+
+- `Ptuh_star.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/05-Ptuh-sRNA-ShortStack_4.1.0/Ptuh_ShortStack_4.1.0_star.gff3
+
+- `Ptuh_precursor.fasta` - https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/05-Ptuh-sRNA-ShortStack_4.1.0/Ptuh_ShortStack_4.1.0_precursor.fasta
+
+- `Ptuh_precursor.gff3` - https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output/05-Ptuh-sRNA-ShortStack_4.1.0/Ptuh_ShortStack_4.1.0_precursor.gff3
+
 
 ### lncRNA
 
