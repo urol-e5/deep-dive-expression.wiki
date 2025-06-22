@@ -284,10 +284,13 @@ UTR regions defined as 1kb preceding/following the mRNA and manually identified.
 
 ### lncRNA
 
-- `lncRNA_renamed.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/F-Ptuh/output/17-Ptuh-lncRNA/Ptuh-lncRNA.fasta
+- `Ptuh-lncRNA.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/F-Ptuh/output/17-Ptuh-lncRNA/Ptuh-lncRNA.fasta
 
-- `lncRNA.gtf` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/F-Ptuh/output/17-Ptuh-lncRNA/Ptuh-lncRNA.gtf
+- bffa1a25be05ef32860e320a0938da2b  Ptuh-lncRNA.fasta
 
+- `Ptuh-lncRNA.gtf` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/F-Ptuh/output/17-Ptuh-lncRNA/Ptuh-lncRNA.gtf
+
+- 7af358af4888b81c46cda51b37161e61  Ptuh-lncRNA.gtf
 
 
 ### Protein
