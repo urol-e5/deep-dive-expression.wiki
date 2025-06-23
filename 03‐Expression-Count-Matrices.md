@@ -20,7 +20,9 @@ RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output
 
 miRNA: https://github.com/urol-e5/deep-dive-expression/tree/main/E-Peve/output/03.1-Peve-sRNA-summary/Peve_miRNA_ShortStack_counts_formatted.txt
 
-lncRNA: 
+lncRNA: https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/E-Peve/output/18-Peve-lncRNA-matrix/Peve-lncRNA-counts.txt
+
+`526d9434388c314119248e9347b03e34  ../output/18-Peve-lncRNA-matrix/Peve-lncRNA-counts.txt`
 
 
 ---
