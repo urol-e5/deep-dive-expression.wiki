@@ -33,7 +33,9 @@ RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output
 
 miRNA: https://github.com/urol-e5/deep-dive-expression/tree/main/F-Ptuh/output/03.1-Ptuh-sRNA-summary/Ptuh_miRNA_ShortStack_counts_formatted.txt
 
-lncRNA: 
+lncRNA: https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/F-Ptuh/output/18-Ptuh-lncRNA-matrix/Ptuh-lncRNA-counts.txt
+
+`7e8bcec0027fef9d50efa68d0eedf927  ../output/18-Ptuh-lncRNA-matrix/Ptuh-lncRNA-counts.txt`
 
 
 
