@@ -125,11 +125,11 @@ UTR regions defined as 1kb preceding/following the mRNA and manually identified.
 
 - `Apul-lncRNA.gtf` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/D-Apul/output/31-Apul-lncRNA/Apul-lncRNA.gtf
 
-8e0251ba08e599dbac578e90c3898e27  ../output/31-Apul-lncRNA/Apul-lncRNA.gtf
+`8e0251ba08e599dbac578e90c3898e27  ../output/31-Apul-lncRNA/Apul-lncRNA.gtf`
 
 - `Apul_lncRNA.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/D-Apul/output/31-Apul-lncRNA/Apul-lncRNA.fasta
 
-7e43adb7cd8b3fc34ac062d9cdc8a320  ../output/31-Apul-lncRNA/Apul-lncRNA.fasta
+`7e43adb7cd8b3fc34ac062d9cdc8a320  ../output/31-Apul-lncRNA/Apul-lncRNA.fasta`
 
 
 ---
@@ -207,11 +207,13 @@ Code for transcripts fasta construction here: https://github.com/urol-e5/deep-di
 
 ### lncRNA
 
-- `Peve_lncRNAs.fasta` - https://gannet.fish.washington.edu/acropora/E5-deep-dive-expression/output/01.6-lncRNA-pipline/Peve_lncRNA.fasta
+- `Peve-lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/E-Peve/output/17-Peve-lncRNA/Peve-lncRNA.fasta
 
-- `lncRNA.bed` - https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.61-lncRNA-pipeline/lncRNA.bed
+`e059cb62bd600a2ebf9193878a1c6420  ../output/17-Peve-lncRNA/Peve-lncRNA.fasta`
 
-`lncRNA.gtf` - https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.61-lncRNA-pipeline/lncRNA.gtf
+- `Peve-lncRNA.gtf` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/E-Peve/output/17-Peve-lncRNA/Peve-lncRNA.gtf
+
+`5d3dcf622a74a6c7bf35556437a9b1ef  ../output/17-Peve-lncRNA/Peve-lncRNA.gtf`
 
 ### Proteins
 
