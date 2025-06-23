@@ -213,7 +213,7 @@ Code for transcripts fasta construction here: https://github.com/urol-e5/deep-di
 
 - `Peve-lncRNA.gtf` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/E-Peve/output/17-Peve-lncRNA/Peve-lncRNA.gtf
 
-`5d3dcf622a74a6c7bf35556437a9b1ef  ../output/17-Peve-lncRNA/Peve-lncRNA.gtf`
+`91f6bd568f14f5e3705cc83327f65256  ../output/17-Peve-lncRNA/Peve-lncRNA.gtf`
 
 ### Proteins
 
