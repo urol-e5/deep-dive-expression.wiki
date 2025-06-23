@@ -125,7 +125,7 @@ UTR regions defined as 1kb preceding/following the mRNA and manually identified.
 
 - `Apul-lncRNA.gtf` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/D-Apul/output/31-Apul-lncRNA/Apul-lncRNA.gtf
 
-`63e33be66cb466365e0451cc9a864a06  ../output/31-Apul-lncRNA/Apul-lncRNA.gtf`
+`9ee2ed68f306e96a50737aa9eed618c4  ../output/31-Apul-lncRNA/Apul-lncRNA.gtf`
 
 - `Apul_lncRNA.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/D-Apul/output/31-Apul-lncRNA/Apul-lncRNA.fasta
 
