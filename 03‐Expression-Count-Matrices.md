@@ -7,7 +7,7 @@ _see below for code_
 
 miRNA: https://github.com/urol-e5/deep-dive-expression/blob/main/D-Apul/output/03.1-Apul-sRNA-summary/Apul_miRNA_ShortStack_counts_formatted.txt
 
-lncRNA: https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/D-Apul/output/32-Apul-lncRNA-matrix/Apul-lncRNA-counts.txt 
+lncRNA: https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.6-lncRNA-pipeline/Apul-lncRNA-counts-filtered.txt
 
 `489ed4feceaa8a4aa31cfb8bc4423075  ../output/32-Apul-lncRNA-matrix/Apul-lncRNA-counts.txt`
 
@@ -20,7 +20,7 @@ RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/E-Peve/output
 
 miRNA: https://github.com/urol-e5/deep-dive-expression/tree/main/E-Peve/output/03.1-Peve-sRNA-summary/Peve_miRNA_ShortStack_counts_formatted.txt
 
-lncRNA: https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/E-Peve/output/18-Peve-lncRNA-matrix/Peve-lncRNA-counts.txt
+lncRNA: https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.6-lncRNA-pipeline/Peve-lncRNA-counts-filtered.txt
 
 `526d9434388c314119248e9347b03e34  ../output/18-Peve-lncRNA-matrix/Peve-lncRNA-counts.txt`
 
@@ -33,7 +33,7 @@ RNA-seq: https://github.com/urol-e5/deep-dive-expression/blob/main/F-Ptuh/output
 
 miRNA: https://github.com/urol-e5/deep-dive-expression/tree/main/F-Ptuh/output/03.1-Ptuh-sRNA-summary/Ptuh_miRNA_ShortStack_counts_formatted.txt
 
-lncRNA: https://raw.githubusercontent.com/urol-e5/deep-dive-expression/refs/heads/main/F-Ptuh/output/18-Ptuh-lncRNA-matrix/Ptuh-lncRNA-counts.txt
+lncRNA: https://github.com/urol-e5/deep-dive-expression/blob/main/M-multi-species/output/01.6-lncRNA-pipeline/Ptuh-lncRNA-counts-filtered.txt
 
 `7e8bcec0027fef9d50efa68d0eedf927  ../output/18-Ptuh-lncRNA-matrix/Ptuh-lncRNA-counts.txt`
 
